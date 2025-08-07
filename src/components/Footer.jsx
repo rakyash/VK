@@ -7,10 +7,9 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* Brand Info */}
         <div>
-          <h1 className="text-2xl font-bold">Evara Films</h1>
+          <h1 className="text-2xl font-bold">VK Film's</h1>
           <p className="mt-2 text-sm text-gray-400">
-            Capturing dreams, framing creativity. Join our contests and showcase
-            your talent.
+            Capturing dreams, framing creativity.
           </p>
         </div>
 
@@ -23,7 +22,7 @@ const Footer = () => {
                 Home
               </Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="/contest" className="hover:text-white">
                 Contest
               </Link>
@@ -32,12 +31,12 @@ const Footer = () => {
               <Link to="/winners" className="hover:text-white">
                 Winners
               </Link>
-            </li>
-            <li>
+            </li> */}
+            {/* <li>
               <Link to="/gallery" className="hover:text-white">
                 Gallery
               </Link>
-            </li>
+            </li> */}
             <li>
               <Link to="/about" className="hover:text-white">
                 About
@@ -46,6 +45,11 @@ const Footer = () => {
             <li>
               <Link to="/contact" className="hover:text-white">
                 Contact
+              </Link>
+            </li>
+            <li>
+              <Link to="/services" className="hover:text-white">
+                Services
               </Link>
             </li>
           </ul>
@@ -84,7 +88,7 @@ const Footer = () => {
       </div>
 
       <div className="text-center text-sm text-gray-500 mt-10">
-        © {new Date().getFullYear()} Evara Films. All rights reserved.
+        © {new Date().getFullYear()} VK Films. All rights reserved.
       </div>
     </footer>
   );

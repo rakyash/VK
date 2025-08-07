@@ -1,62 +1,79 @@
+import React from "react";
+
 const About = () => {
   return (
-    <div className="pt-20 p-8 max-w-4xl mx-auto space-y-6" data-aos="fade-up">
+    <div className="pt-44 p-8 max-w-4xl mx-auto space-y-6" data-aos="fade-up">
       <h2
-        className="text-4xl font-bold mb-4 text-green-700 text-center"
+        className="text-4xl font-bold mb-4 text-gray-700 text-center"
         data-aos="zoom-in"
       >
-        Why Evara Films
+        About VK Films
       </h2>
 
       <p className="text-gray-700 leading-relaxed" data-aos="fade-right">
-        EVARA is more than just a name—it's a reflection of our passion for
-        storytelling. Inspired by “Ever”, it symbolizes timeless moments, while
-        “Aura” represents the beauty and emotions we capture in every frame.
+        <strong>VK Films</strong> isn’t just a name — it’s a vision rooted in
+        passion, creativity, and emotion. “VK” stands for more than initials; it
+        reflects a commitment to <strong>Visual Keepsakes</strong> — timeless
+        frames that hold stories, emotions, and memories you'll cherish forever.
       </p>
 
       <p className="text-gray-700 leading-relaxed" data-aos="fade-left">
-        It resembles words like “Avara” (अवर्त) or “Eshvara” (ईश्वर), which
-        relate to greatness, divinity, or protection.
+        Drawing inspiration from the world around us, VK Films captures the soul
+        of every celebration — from the sacred vows of a wedding to the joy of
+        pre-wedding moments and grand events. Every shot we take is guided by
+        heart, culture, and an eye for timeless beauty.
+      </p>
+
+      {/* <div className="border-t pt-6" data-aos="zoom-in-up">
+        <h3 className="text-2xl font-semibold text-gray-800 mb-4">
+          💫 What VK Films Stands For:
+        </h3>
+        <ul className="list-disc list-inside text-gray-700 space-y-2">
+          <li>
+            <strong>V for Vision:</strong> Seeing beyond the moment to capture
+            raw emotion and natural beauty.
+          </li>
+          <li>
+            <strong>K for Keepsake:</strong> Creating memories that live beyond
+            the frame.
+          </li>
+        </ul>
+      </div> */}
+
+      <p className="text-gray-700 leading-relaxed" data-aos="fade-up">
+        Our icon is more than design — it symbolizes elegance and meaning. The
+        lotus held gently in the icon speaks to charm and new beginnings, while
+        its abstract elements embrace modern aesthetics with traditional roots.
+        Much like the films we create — graceful, powerful, and deeply personal.
       </p>
 
       <p className="text-gray-700 leading-relaxed" data-aos="fade-up">
-        Rooted in artistry and culture, EVARA blends tradition with modern
-        creativity, ensuring every photograph is more than just an image—it’s a
-        memory, a feeling, a story. Through our lens, we turn fleeting moments
+        With VK Films, you're not just getting a photographer or a filmmaker —
+        you're partnering with artists who care deeply about your story. We
+        blend cinematic style with authenticity to turn your fleeting moments
         into everlasting treasures.
       </p>
 
-      <div className="border-t pt-6">
-        <h3
-          className="text-2xl font-semibold text-gray-800"
-          data-aos="zoom-in-up"
-        >
-          Breakdown
+      {/* Photographer Details Section */}
+      <div className="border-t pt-6" data-aos="fade-up">
+        <h3 className="text-2xl font-semibold text-gray-800 mb-4">
+          📸 About the Photographer
         </h3>
-        <ul
-          className="list-disc list-inside text-gray-700 mt-2 space-y-1"
-          data-aos="fade-right"
-        >
-          <li>
-            <strong>Brand Initial:</strong> 'E'
-          </li>
-          <li>
-            <strong>An Elegant Wedding Elephant</strong>
-          </li>
-          <li>
-            <strong>Held Lotus represents Charm</strong>
-          </li>
-        </ul>
+        <p className="text-gray-700 leading-relaxed mb-2">
+          With over a <b>3+</b> of professional experience, our lead
+          photographer is certified in Advanced Wedding & Event Photography from
+          internationally recognized institutions.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-2">
+          Specializing in cinematic storytelling and candid photography, they
+          bring a deep understanding of visual composition, lighting, and
+          post-production to every project.
+        </p>
+        <p className="text-gray-700 leading-relaxed">
+          Their passion for capturing authentic emotions and timeless beauty
+          makes every frame a lasting memory.
+        </p>
       </div>
-
-      <p className="text-gray-700 leading-relaxed" data-aos="fade-up">
-        For our Icon design, we created the primary element as an elephant in an
-        abstract form. Elephants symbolize luck and prosperity, but they also
-        stand for strength, wisdom, long life, and vitality. The elephant’s ear
-        highlights the letter 'E' to subtly reflect our brand's initial. We
-        embraced a royal and classy style—perfectly capturing the essence of
-        weddings.
-      </p>
     </div>
   );
 };
